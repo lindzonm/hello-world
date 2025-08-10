@@ -1,18 +1,147 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>my-first-website</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agents Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet" />
 </head>
-
 <body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo"></div>
+      </div>
 
-<img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+      <div class="account">
+        <div class="account-name">Eric Zakariasson</div>
+        <div class="account-meta">Business · Pend</div>
+      </div>
 
-<!-- Change this code here by copy and pasting your template on line 15 -->
-<p>Welcome to your first GitHub Pages website!</p>
+      <nav class="nav">
+        <a class="nav-item active" href="#">Overview</a>
+        <a class="nav-item" href="#">Settings</a>
+        <a class="nav-item" href="#">Members</a>
+        <div class="nav-divider"></div>
+        <a class="nav-item" href="#">Integrations</a>
+        <a class="nav-item" href="#">Background Agents</a>
+        <a class="nav-item" href="#">BugBot</a>
+        <div class="nav-divider"></div>
+        <a class="nav-item" href="#">Usage</a>
+        <a class="nav-item" href="#">Billing & Invoices</a>
+        <div class="nav-divider"></div>
+        <a class="nav-item" href="#">Docs</a>
+        <a class="nav-item" href="#">Contact Us</a>
+      </nav>
+    </aside>
 
+    <main class="content">
+      <header class="topbar">
+        <div class="breadcrumbs">
+          <span>Agents</span>
+          <span class="badge">NEW</span>
+          <span class="chevron">›</span>
+          <span class="muted">Dashboard</span>
+        </div>
+        <div class="user-avatar">EZ</div>
+      </header>
+
+      <section class="kpis">
+        <article class="card kpi">
+          <div class="kpi-header">
+            <div class="kpi-value">500 <span class="muted">/ 500</span></div>
+          </div>
+          <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="500">
+            <div class="bar" style="width: 100%"></div>
+          </div>
+          <div class="kpi-title">Included Requests</div>
+          <div class="kpi-sub">500 requests included in your plan. Last reset on: Jun 20, 2025</div>
+        </article>
+
+        <article class="card kpi">
+          <div class="kpi-header">
+            <div class="kpi-value">$1.97 <span class="muted">/ $100.00</span></div>
+          </div>
+          <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="1.97">
+            <div class="bar" style="width: 2%"></div>
+          </div>
+          <div class="kpi-title">Usage-Based Spend (Team)</div>
+          <div class="kpi-sub">Pay for extra requests beyond your plan limits.</div>
+        </article>
+
+        <article class="card kpi callout">
+          <div class="callout-icon">⚙︎</div>
+          <div class="callout-content">
+            <div class="callout-title">Set Spending Limit</div>
+            <div class="callout-sub">$100.00 team spend · No user limits</div>
+          </div>
+          <button class="btn ghost">Configure</button>
+        </article>
+      </section>
+
+      <section class="analytics card">
+        <div class="toolbar">
+          <div class="segmented">
+            <button class="seg active">1d</button>
+            <button class="seg">7d</button>
+            <button class="seg">30d</button>
+            <button class="seg pill">Jun 28 – Jul 06</button>
+          </div>
+          <div class="tools">
+            <div class="search">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14zm0 2a5 5 0 1 0 0 10A5 5 0 0 0 11 6zm9.707 12.293-3.4-3.4a1 1 0 0 0-1.414 1.414l3.4 3.4a1 1 0 0 0 1.414-1.414z"/></svg>
+              <input type="text" placeholder="Search by email or name" />
+            </div>
+            <button class="btn">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 13h18v-2H3v2zm0 6h18v-2H3v2zM3 7h18V5H3v2z"/></svg>
+              <span>View Full Analytics</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><div class="stat-value">1</div><div class="stat-label">Total Users</div></div>
+          <div class="stat"><div class="stat-value">3,298</div><div class="stat-label">Lines of Agent Edits</div></div>
+          <div class="stat"><div class="stat-value">0</div><div class="stat-label">Tabs Accepted</div></div>
+          <div class="stat"><div class="stat-value">114</div><div class="stat-label">Chats</div></div>
+        </div>
+
+        <div class="chart">
+          <svg viewBox="0 0 700 240" preserveAspectRatio="none">
+            <!-- grid -->
+            <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+              <line x1="0" y1="200" x2="700" y2="200" />
+              <line x1="0" y1="150" x2="700" y2="150" />
+              <line x1="0" y1="100" x2="700" y2="100" />
+              <line x1="0" y1="50" x2="700" y2="50" />
+            </g>
+            <!-- line -->
+            <polyline fill="none" stroke="url(#grad)" stroke-width="3" points="0,120 100,120 200,220 300,60 400,60 500,60 600,160 700,200" />
+            <!-- gradient for line -->
+            <defs>
+              <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#82aaff" />
+                <stop offset="100%" stop-color="#6ee7b7" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="chart-xlabels">
+            <span>Jun 29</span>
+            <span>Jun 30</span>
+            <span>Jul 01</span>
+            <span>Jul 02</span>
+            <span>Jul 03</span>
+            <span>Jul 04</span>
+            <span>Jul 05</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">© 2025 Your Team</footer>
+    </main>
+  </div>
 </body>
 </html>
